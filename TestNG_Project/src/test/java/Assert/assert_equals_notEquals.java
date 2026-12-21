@@ -1,4 +1,4 @@
-package Sample_Project;
+package Assert;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
